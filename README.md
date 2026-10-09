@@ -1,11 +1,4 @@
----
-date: 2026-08-16
-description: What this Hermes implementation does, the Hermes tools it uses, and every model/API/provider that facilitates it.
-type: reference
-tags: [Hermes]
----
-
-# Hermes Agent — this implementation
+# Hermes Agent
 
 ## What it does
 
@@ -31,6 +24,13 @@ management**, below.
                          │  cron)       │ │ MEDIA: audio  │   australia-brief only)
                          └──────────────┘ └──────────────┘
 ```
+
+<img src="imgs/1.png">
+<img src="imgs/2.png">
+<img src="imgs/3.png">
+<img src="imgs/4.png">
+<img src="imgs/5.png">
+
 
 ## Features
 
