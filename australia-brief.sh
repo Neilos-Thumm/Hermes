@@ -16,7 +16,8 @@ for item in root.findall(".//item")[:15]:
 
 echo
 echo "## Guardian Australia"
-curl -s -L -A "Mozilla/5.0" "https://www.theguardian.com/australia-news/rss" | python3 -c '
+# Guardian blocks the Mozilla UA (HTTP 403); curl's default UA works.
+curl -s -L -A "curl/8.0" "https://www.theguardian.com/australia-news/rss" | python3 -c '
 import re, sys, xml.etree.ElementTree as ET
 root = ET.fromstring(sys.stdin.read())
 count = 0
